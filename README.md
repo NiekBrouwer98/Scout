@@ -1,6 +1,10 @@
-# Paper Agent
+# Scout
 
 Fetches new papers from arXiv and OpenAlex every Monday at 14:00 and emails you a ranked digest. Filters by topic relevance to reduce noise compared to Google Scholar alerts.
+
+## Preview
+
+![Scout digest email](Screenshot%202026-03-20%20150032.png)
 
 ## Sources
 
