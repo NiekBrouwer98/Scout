@@ -1,0 +1,88 @@
+search:
+  lookback_days: 7
+
+scoring:
+  minimum_score: 0.15
+
+  # Weight 0.20 each, capped at 0.60 total
+  high_value_terms:
+    - "large language model"
+    - "llm"
+    - "agent"
+    - "multi-agent"
+    - "transformer"
+    - "foundation model"
+    - "chain of thought"
+    - "retrieval augmented generation"
+    - "rag"
+
+  # Weight 0.10 each, capped at 0.30 total
+  medium_value_terms:
+    - "fine-tuning"
+    - "prompt engineering"
+    - "in-context learning"
+    - "protein"
+    - "molecular"
+    - "drug discovery"
+    - "protein structure"
+    - "genomics"
+    - "rna"
+    - "crispr"
+    - "alphafold"
+    - "drug design"
+
+  # Weight 0.05 each, capped at 0.15 total
+  low_value_terms:
+    - "neural network"
+    - "deep learning"
+    - "benchmark"
+    - "evaluation"
+    - "diffusion model"
+    - "reinforcement learning"
+
+authors: []
+  # Add author names here to include all their recent papers regardless of topic score.
+  # Example:
+  # - "Demis Hassabis"
+  # - "Yann LeCun"
+
+sources:
+  arxiv:
+    enabled: true
+    max_results: 200
+    categories:
+      - "cs.AI"   # Artificial Intelligence
+      - "cs.CL"   # Computation and Language (NLP / LLMs)
+      - "cs.LG"   # Machine Learning
+      - "cs.MA"   # Multi-Agent Systems
+      - "q-bio.BM" # Biomolecules
+      - "q-bio.GN" # Genomics
+      - "q-bio.QM" # Quantitative Methods
+
+  openalex:
+    enabled: true
+    max_results: 200
+    # Stable OpenAlex concept IDs — do not change these
+    concept_ids:
+      - "C154945302"  # Artificial intelligence
+      - "C204321447"  # Natural language processing
+      - "C119857082"  # Machine learning
+      - "C2978874"    # Multi-agent system
+      - "C153911025"  # Molecular biology
+      - "C185592680"  # Drug discovery
+      - "C2776996"    # Protein structure prediction
+
+email:
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  use_tls: true
+  sender_email: "CHANGE_ME@gmail.com"
+  # Use a Gmail App Password — NOT your regular Gmail password.
+  # Instructions: https://support.google.com/accounts/answer/185833
+  sender_password: "CHANGE_ME"
+  recipients:
+    - "CHANGE_ME@example.com"
+  subject_prefix: "Weekly AI Paper Digest"
+
+digest:
+  max_papers: 100   # cap total papers shown per digest
