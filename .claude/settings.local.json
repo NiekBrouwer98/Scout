@@ -4,7 +4,14 @@
       "Bash(git -C /c/Users/nbrouwer1/Cursor_projects/Paper-agent log --oneline -5)",
       "Bash(python -m py_compile main.py src/fetcher.py src/scorer.py src/database.py src/digest.py src/mailer.py setup_scheduler.py)",
       "mcp__zotero__zotero_get_tags",
-      "Bash(python main.py)"
+      "Bash(python main.py)",
+      "Bash(schtasks //query //fo LIST //v)",
+      "Bash(schtasks //query //fo LIST)",
+      "Bash(schtasks //query //fo CSV //v)",
+      "Bash(.venv/Scripts/python.exe setup_scheduler.py)",
+      "Bash(schtasks //query //tn ScoutWeeklyDigest //fo LIST //v)",
+      "Bash(schtasks //query //tn \"Scout\\\\WeeklyDigest\" //fo LIST //v)",
+      "Bash(.venv/Scripts/python.exe main.py)"
     ]
   }
 }
